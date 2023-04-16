@@ -44,7 +44,11 @@ The usage of paper shredders, which are readily available and come in a variety 
 4. **Commercial shredders**: These machines are made for heavy-duty use in companies or organisations that need to shred a lot of documents.
 
 
-![](https://images.app.goo.gl/xdVvF1PGqyiPu1fPA)
+![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png)
+
+
+When paper is sent through the shredder, it is shredded into tiny pieces by a succession of razor-sharp blades or teeth. 
+Consider the intended usage and the level of security required for the documents being shredded when selecting a paper shredder. While enterprises and organisations may need a higher level of protection and may need a shredder that slices paper into finer particles, a basic shredder that cuts paper into strips may be adequate for personal usage. Even though a paper shredder might aid in protecting confidential information, it is significant to note.
 
 
 
