@@ -73,6 +73,30 @@ Consider the intended usage and the level of security required for the documents
 
 
 
+***
+
+**REFERENCES**
+| Sr no. | Links |
+| ------------- | ------------- |
+| 1. | https://nevonprojects.com/motorized-paper-shredder-machine/ |
+| 2. | https://www.behance.net/search/projects/?search=Paper+Shredder&sort=recommended&time=month | 
+| 3. | https://forum.arduino.cc/t/arduino-connected-to-a-paper-shredder-maplin-basic-model/115804 |
+| 4. | https://forum.arduino.cc/t/need-to-hack-into-a-paper-shredder-help/17393 |
+| 5. | https://forum.phpoc.com/blogs/khanh-s-blog/601-monitoring-the-fullness-of-paper-shredder |
+| 6. | https://www.academia.edu/44020866/Eco_friendly_Shredder_Machine_Project_Mechanical_Engineering_Design_Final_Year_Project |
+
+***
+
+**FIGURE REFERENCES**
+
+| Sr no. | Links |
+| ------------- | ------------- |
+| 1. | https://nevonprojects.com/motorized-paper-shredder-machine/ |
+| 2. | https://images.app.goo.gl/xdVvF1PGqyiPu1fPA |
+| 3. | https://images.app.goo.gl/JU1fL9ktdhaa56g29 |
+
+
+
 
 
 
