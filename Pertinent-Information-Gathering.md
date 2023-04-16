@@ -13,7 +13,7 @@ After the 1988 Supreme Court decision in California v. Greenwood, which held tha
 
 
 ![](https://www.crosscutshredding.co.uk/wp-content/uploads/2023/03/First-Paper-Shredder-min.png)
-
+***
 **SIGNIFICANCE**
 
 Many companies still use paper-based records for their information. Every organisation must take document security into account, even though cybersecurity is currently the most common security breach. Paper shredders are a simple, reliable method of maintaining document security.Here are some pros of having a paper shredder in every company.
@@ -49,6 +49,26 @@ The usage of paper shredders, which are readily available and come in a variety 
 
 When paper is sent through the shredder, it is shredded into tiny pieces by a succession of razor-sharp blades or teeth. 
 Consider the intended usage and the level of security required for the documents being shredded when selecting a paper shredder. While enterprises and organisations may need a higher level of protection and may need a shredder that slices paper into finer particles, a basic shredder that cuts paper into strips may be adequate for personal usage. Even though a paper shredder might aid in protecting confidential information, it is significant to note.
+
+***
+
+**LIST OF EQUIPMENTS**
+| Sr no. | Components or parts used | Mechanism | Links|
+| ------------- | ------------- | ------------- | ------------- |
+| 1. | Motor | A motor is required to drive the shredding blades. It converts electrical energy into mechanical energy, which is then used to cut the paper into small pieces. A DC motor is typically used for this purpose. | http://instructables.com/how-to-make-a-paper-shredder |
+| 2. | Shredding Blades | Shredding blades are responsible for cutting the paper into small pieces. The blades can be made of metal or plastic, and can be either straight or cross-cut. Cross-cut blades are more secure than straight blades because they cut the paper into smaller pieces. | http://mechatronics.com/applications/paper-shredder |
+| 3. | Power source | A power supply is needed to power the Arduino board, motor driver, and DC motor. A 12V DC power supply is commonly used. | http://engineersgarage.com/articles/paper-shredder-working-and-types |
+| 4.  | Switch | A switch is used to turn the shredder on and off. It can be a simple toggle switch or a push-button switch.  | http://forums.adafruit.com/viewtopic.php?t=8655 |
+| 5.  | Motor driver |  A motor driver circuit is required to control the speed and direction of the dc motor | http://forum.arduino.cc/index.php?topic=512981.0 |
+| 6.| Arduino board |An Arduino board can be used to control the motor and other components of the shredder. | https://projecthub.arduino.cc/phpoc_man/17528833-15a4-4335-91b9-09f570a1a9f5 |
+| 7. | Paper feed slot | The paper feed slot is the opening in the shredder where the paper is inserted. It can be designed to accommodate different sizes and types of paper. | |
+| 8.  | Gears | Gears are used to transmit power from the motor to the shredding blades. They can be made of metal or plastic and come in different sizes and shapes | |
+| 9.  | Circuit Board | Connects and mounts the components of the project | |
+| 10. | IR sensor module | This component contains an IR transmitter and an IR receiver that work together to detect the presence of paper in the shredder's paper feed slot. | |
+| 11. | Collection bin | The collection bin is the container where the shredded paper is collected. It can be designed to be removable or built into the shredder. | |
+| 12. | Potentiometer | The potentiometer can be used to adjust the voltage or signal level that is required to trigger the sensor that detects the presence of paper | |
+| 13. |  Bearings | bearings can be used to support the rotating cutting blades and reduce friction between the blades and the housing of the shredder.  | |
+
 
 
 
