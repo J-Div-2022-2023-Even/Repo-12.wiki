@@ -12,7 +12,7 @@ After the 1988 Supreme Court decision in California v. Greenwood, which held tha
 
 
 
-![](https://www.crosscutshredding.co.uk/wp-content/uploads/2023/03/First-Paper-Shredder-min.png)
+![first-paper-shredder-featured](https://user-images.githubusercontent.com/130591397/232301288-a900a803-8121-4e2b-9bb1-4b598158daf9.jpg)
 ***
 **SIGNIFICANCE**
 
