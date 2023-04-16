@@ -1,6 +1,6 @@
 Welcome to the Repo-12 wiki!
 |------------------|
-Good day! Here is a little introduction to our collaborators for the paper shredding bot and welcome to Team 12 Repository.Five people make up our team: Swathi, Anusha, Suraj, Sagar, and Abhay.
+Good day! Welcome to Team 12 Repository and let me give you a little introduction to our paper shredding bot collaborators. Our team consists of five individuals: Swathi, Anusha, Suraj, Sagar, and Abhay.
 
 
 Name: Swathi Kulkarni
