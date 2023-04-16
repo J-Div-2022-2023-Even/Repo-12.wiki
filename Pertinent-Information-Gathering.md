@@ -29,6 +29,8 @@ Many companies still use paper-based records for their information. Every organi
 
 The usage of paper shredders, which are readily available and come in a variety of types, sizes, and capacities, is the current solution to the issue. Paper documents are shredded into tiny bits by paper shredders, making it nearly impossible for anyone to piece the original document back together.
 
+***
+
 **DIFFERENT TYPES OF PAPER SHREDDERS**
 
 
