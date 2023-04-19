@@ -49,8 +49,16 @@ The usage of paper shredders, which are readily available and come in a variety 
 
 ![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png)
 
+**BASIC MECHANISM USED FOR ANY TYPE OF PAPER SHREDDER**
+The fundamental working principle of a paper shredder is to cut paper into thin strips or fragments using a series of sharp blades or cutting wheels. The usual power source for the blades or wheels is an electric motor or a manual crank.
 
-When paper is sent through the shredder, it is shredded into tiny pieces by a succession of razor-sharp blades or teeth. 
+A series of revolving blades or wheels on top of a conventional shredder design grasp the paper as it is fed into a slot there. The paper is cut into thin strips or bits while the blades or wheels revolve. After that, the shredder collects the paper in a bag or canister.
+
+Depending on the sort of shredder being constructed, the blades' or wheels' size and form may change. For instance, a strip-cut shredder might use a series of blades that are closely spaced to cut paper into long, narrow strips. On the other hand, a cross-cut shredder might contain two sets of blades that shred the paper into tiny, confetti-like fragments.
+
+A safety switch that shuts off the motor if the shredder is overloaded or if something other than paper is fed into the shredder slot is one example of a safety feature that might be incorporated into the shredder's design. The reverse function of some shredders allows the user to clean jams or blockages in the shredder blades.
+
+In general, a paper shredder works by slicing paper into thin strips or bits using a set of razor-sharp blades or cutting wheels, with various safety features built into the design. When paper is sent through the shredder, it is shredded into tiny pieces by a succession of razor-sharp blades or teeth. 
 Consider the intended usage and the level of security required for the documents being shredded when selecting a paper shredder. While enterprises and organisations may need a higher level of protection and may need a shredder that slices paper into finer particles, a basic shredder that cuts paper into strips may be adequate for personal usage. Even though a paper shredder might aid in protecting confidential information, it is significant to note.
 
 ***
