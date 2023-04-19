@@ -50,6 +50,8 @@ The usage of paper shredders, which are readily available and come in a variety 
 ![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png)
 
 **BASIC MECHANISM USED FOR ANY TYPE OF PAPER SHREDDER**
+
+
 The fundamental working principle of a paper shredder is to cut paper into thin strips or fragments using a series of sharp blades or cutting wheels. The usual power source for the blades or wheels is an electric motor or a manual crank.
 
 A series of revolving blades or wheels on top of a conventional shredder design grasp the paper as it is fed into a slot there. The paper is cut into thin strips or bits while the blades or wheels revolve. After that, the shredder collects the paper in a bag or canister.
