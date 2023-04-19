@@ -34,16 +34,17 @@ The usage of paper shredders, which are readily available and come in a variety 
 **DIFFERENT TYPES OF PAPER SHREDDERS**
 
 
-1. Shredders that cut paper into long, thin strips are known as **Strip-cutters**. They are the simplest and least expensive kind of a shredder.
+* **Strip-cut shredder**: This type of shredder uses rotating blades to cut paper into long, narrow strips. The blades are typically set close together to ensure that the paper is completely shredded.
 
+* **Cross-cut shredder**: A cross-cut shredder uses two sets of blades that rotate in opposite directions to cut paper into small, confetti-like pieces. This type of shredder provides greater security, as it makes it much more difficult to reconstruct shredded documents.
 
-2. **Cross-cut shredders**, which offer a higher level of protection than strip-cut shredders, shred paper into tiny, rectangular bits.
+* **Micro-cut shredder**: A micro-cut shredder uses extremely small blades to cut paper into tiny pieces, making it virtually impossible to reconstruct shredded documents. This type of shredder is often used for highly sensitive documents.
 
+* **Grater shredder**: This type of shredder uses a series of sharp teeth to grate paper into small pieces. The shredding mechanism is typically operated by a hand crank or motor.
 
-3. **Micro-cut shredders**: These provide the maximum level of protection by shredding paper into little, confetti-like fragments.
+* **Hammermill shredder**: A hammermill shredder uses a high-speed rotor with a series of hammers to pulverize paper into small pieces. This type of shredder is often used for industrial applications and can handle large volumes of paper.
 
-
-4. **Commercial shredders**: These machines are made for heavy-duty use in companies or organisations that need to shred a lot of documents.
+* **Piercing and tearing shredder**: This type of shredder uses a set of sharp blades that pierce and tear the paper into small pieces. It is often used for destroying credit cards, CDs, and other hard materials.
 
 
 ![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png)
