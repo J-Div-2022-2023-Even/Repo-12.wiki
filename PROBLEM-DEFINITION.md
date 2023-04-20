@@ -1,4 +1,4 @@
- 0.1 identifying the objectives
+** 0.1 identifying the objectives**
 
 | **SI no** |         **Objective**                 | 
 | --------- | ------------------------------------- |
@@ -11,4 +11,5 @@
 |    6.     |  portable |
 
 ***Problem definition(ver.0.1)**
+
 To Design an semi-automatic paper shredder which is user-friendly, effective, simple to operate and maintain, and tiny enough to fit in confined areas. The machine should be made with accessibility in mind, with parts that are simple to clean and replace when necessary and portable.
