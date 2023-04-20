@@ -29,7 +29,7 @@ To design a paper shredder model which is semi-automatic should be made within t
 
 **0.3** **Establishing Functions**
 
-| **SI no** |         **Constraints**               | 
+| **SI no** |         **Functions**               | 
 | --------- | ------------------------------------- |
 |    1.     | Shredding paper into small pieces     |
 |    2.     | Automatic start/stop function based on presence of paper |
