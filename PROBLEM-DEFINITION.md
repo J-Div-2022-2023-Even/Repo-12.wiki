@@ -7,7 +7,7 @@
 |    2.     |  simple to operate and maintain       |
 |    3.     |  tiny enough to fit in confined areas |
 |    4.     |  designed with ease of maintenance in mind, with accessible parts that are simple to clean and replace when necessary|
-|    6.     |  portable |
+|    5.     |  portable |
 
 ***Problem definition(ver.0.1)**
 
