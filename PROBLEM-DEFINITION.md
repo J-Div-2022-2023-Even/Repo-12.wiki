@@ -27,7 +27,7 @@ To Design a paper shredder model that is semi-automatic, which is user-friendly,
 
 To design a paper shredder model which is semi-automatic should be made within the manufacturing price of Rs.5000,not exceeding 2ft*2ft,has the ability to shred 1-2 A4 paper at a time in a vertical fashion into extremely fine shreds with a faster shredding pace. The weight should weigh within 1.5kg.
 
-0.3 Establishing Functions
+**0.3** **Establishing Functions**
 
 | **SI no** |         **Constraints**               | 
 | --------- | ------------------------------------- |
