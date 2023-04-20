@@ -99,8 +99,6 @@ Consider the intended usage and the level of security required for the documents
 | 12. | Potentiometer | The potentiometer can be used to adjust the voltage or signal level that is required to trigger the sensor that detects the presence of paper | |
 | 13. |  Bearings | bearings can be used to support the rotating cutting blades and reduce friction between the blades and the housing of the shredder.  | |
 
-
-
 ***
 
 **REFERENCES**
@@ -114,7 +112,6 @@ Consider the intended usage and the level of security required for the documents
 | 6. | https://www.academia.edu/44020866/Eco_friendly_Shredder_Machine_Project_Mechanical_Engineering_Design_Final_Year_Project |
 
 ***
-![Screenshot 2023-04-20 101435](https://user-images.githubusercontent.com/130591397/233260444-5841aeaf-faf4-48a0-b0f9-7cca495d6a34.png)
 
 
 **FIGURE REFERENCES**
