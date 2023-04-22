@@ -65,6 +65,65 @@ The usage of paper shredders, which are readily available and come in a variety 
 
 
 ![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png)
+***
+**MORDENIZED PAPER SHREDDER MACHINE INFORMATION**
+#
+A paper shredder machine can be used to cut papers into small strips or pieces. These machines can be used by government associations or other privately-owned companies to destroy their private papers or confidential documents to avoid them from falling into wrong hands.
+#
+**The Mini Paper Shredder provides following advantages including**
+|----------|
+Fully Motorized Operation
+Steel Blades for long life
+Geared design for high power cutting
+Easy to use compact machine
+#
+
+The paper shredder makes use of 2 x rutting blades to achieve the desired paper cutting. The blades are driven by a dc motor. The dc motor is attached to the blades through a bearing arrangement for high stability.
+The motor is used to drive one blade which in turn drives the other blade using an equal gear mechanism. This ensures both blades move in desired direction and at the same speed. The shredder consists of a metal drawer with handle that allows user to pull out the shredded paper falling through the blades to be easily removed and disposed off.
+The controller panel of the machine consists of switch for turning on and off the machine along with an emergency stop button to pause operation urgently. This we see a compact and portable motor driven paper shredder machine using geared mechanism for offices.
+#
+
+Components
+|--------|
+Electric Motor
+Blades
+Gears
+Shaft
+Bearings
+Controller Circuitry
+Couplings
+Switches
+Handle
+Electrical & Wirings
+Mounts and Joints
+Supporting Frame
+Screws and Fittings
+#
+
+Applications
+|----------|
+Paper Shredding
+Other Shredding
+
+#
+
+Advantages
+|---------|
+Fully Motorized Operation
+Steel Blades for long life
+Geared design for high power cutting
+Easy to use compact machine
+
+#
+
+Disadvantages
+|---------|
+Needs Power supply does not run on battery
+Cannot shred wood, plastic or metal scrap
+
+
+#
+
 
 **BASIC MECHANISM USED FOR ANY TYPE OF PAPER SHREDDER**
 
@@ -79,6 +138,20 @@ A safety switch that shuts off the motor if the shredder is overloaded or if som
 
 In general, a paper shredder works by slicing paper into thin strips or bits using a set of razor-sharp blades or cutting wheels, with various safety features built into the design. When paper is sent through the shredder, it is shredded into tiny pieces by a succession of razor-sharp blades or teeth. 
 Consider the intended usage and the level of security required for the documents being shredded when selecting a paper shredder. While enterprises and organisations may need a higher level of protection and may need a shredder that slices paper into finer particles, a basic shredder that cuts paper into strips may be adequate for personal usage. Even though a paper shredder might aid in protecting confidential information, it is significant to note.
+
+**>Front view**
+![Screenshot 2023-04-22 151202](https://user-images.githubusercontent.com/130591397/233776459-4320a22a-0ae4-4448-beef-14ae52662c1c.png)
+
+#
+**>Side view**
+![Screenshot 2023-04-22 151232](https://user-images.githubusercontent.com/130591397/233776494-ac3705c7-ed04-4150-922a-63167136ba63.png)
+
+#
+**>3D view**
+
+![Screenshot 2023-04-22 151249](https://user-images.githubusercontent.com/130591397/233776527-7e0dbe86-4c46-45c7-97e7-c895d0d8d470.png)
+
+
 
 ***
 
