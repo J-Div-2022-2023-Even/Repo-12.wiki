@@ -9,11 +9,12 @@
 |    3.     |  Tiny enough to fit in confined areas |
 |    4.     |  Designed with ease of maintenance in mind, with accessible parts that are simple to clean and replace when necessary|
 |    5.     |  Portable |
+|    6.     |  Safety |
 
 
 **PROBLEM DEFINITION (ver.0.1)**
 
-To design a paper shredder model that is semi-automatic, which is user-friendly, effective, simple to operate and maintain, and tiny enough to fit in confined areas. The machine should be made with accessibility in mind, with parts that are simple to clean and replace when necessary and portable.
+To design a paper shredder model that is semi-automatic, which is user-friendly, effective, safe to use and maintain, and tiny enough to fit in confined areas. The machine should be made with accessibility in mind, with parts that are simple to clean and replace when necessary and portable.
 
 ***
 
@@ -55,7 +56,7 @@ To design a paper shredder model that shreds paper evenly and into small pieces 
 
 **FINAL VERSION**
 
-Design a paper shredder that is user-friendly, cost efficient, easy to use, easy to maintain, and small enough to fit in restricted spaces. The machine should be constructed with accessibility in mind, with easy-to-clean and replace parts as needed. The device senses the papers and turns its indicator on when in use. Machine ensures that confidential papers are shredded finely. The machine should not cost more than Rs. 5000 to manufacture, should not be larger than 2 ft. by 2 ft., and should be capable of shredding 1–2 A4 sheets of paper vertically at a faster rate. The gadget should also be made of high-quality, abrasion-resistant materials, designed to survive the rigors of regular use, and painted in any neutral or basic tint.
+Design a paper shredder that is user-friendly, cost efficient, safe to use, easy to maintain, and small enough to fit in restricted spaces. The machine should be constructed with accessibility in mind, with easy-to-clean and replace parts as needed. The device senses the papers and turns its indicator on when in use. Machine ensures that confidential papers are shredded finely. The machine should not cost more than Rs. 5000 to manufacture, should not be larger than 2 ft. by 2 ft., and should be capable of shredding 1–2 A4 sheets of paper vertically at a faster rate. The gadget should also be made of high-quality, abrasion-resistant materials, designed to survive the rigors of regular use, and painted in any neutral or basic tint.
 
 
 
