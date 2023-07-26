@@ -1,6 +1,7 @@
 Welcome to the Repo-12 wiki!
 |------------------|
-Good day! Welcome to Team 12 Repository and let me give you a little introduction to our paper shredding bot collaborators. Our team consists of five individuals: Swathi, Anusha, Suraj, Sagar, and Abhay.
+Good day! Welcome to Team 12 Repository!In order to efficiently destroy sensitive documents so that they don't get up in the wrong hands, our team of five ambitious, motivated students has come forward to construct a paper shredding bot.We would like to express our appreciation to Dr. Preeti Patil, our mentor, for her ongoing support and criticism.We also like to express our sincere gratitude to Ramesh Sir and Ashwin Sir, two additional members of our faculty, for their invaluable advice.We would want to express our gratitude to KLE Technological University, our university, for providing us with this wonderful opportunity to demonstrate our abilities and improve our skills.
+
 
 ***
 
